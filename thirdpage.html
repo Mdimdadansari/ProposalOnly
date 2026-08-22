@@ -13,10 +13,10 @@
             <div class="text2">So... Kab Chalein Motiii🫣🤭?</div>
 
             <p class="daytext">Pick a Day📆</p>
-            <input class="dayinput" type="date">
+            <input class="dayinput" id="dateInput" type="date">
             <p class="timetext">What Time?⏰</p>
-            <input class="timeinput" type="time">
-            <button class="button">Set the date🤍</button>
+            <input class="timeinput" id="timeInput" type="time">
+            <button class="button" id="nextButton">Continue 🤍</button>
         </div>
     </div>
 </body>
@@ -26,5 +26,28 @@
     btn.addEventListener("click",function(){
         window.location.href = "fourth.html";
     })
+
+let nextButton = document.querySelector("#nextButton");
+
+nextButton.addEventListener("click", function () {
+
+    let date = document.querySelector("#dateInput").value;
+    let time = document.querySelector("#timeInput").value;
+
+    if (date === "" || time === "") {
+        alert("Pehle date aur time select karo 😊");
+        return;
+    }
+
+    localStorage.setItem("selectedDate", date);
+    localStorage.setItem("selectedTime", time);
+
+    window.location.href = "fourth.html";
+
+});
+
+
+
+    
 </script>
 </html>

@@ -14,27 +14,27 @@
             <p>Bolo Bhainsh</p>
         </div>
         <div class="cards">
-            <div class="carditem">
+            <div class="carditem" data-food="Pizza">
                 <div class="emoji">🍕</div>
                 <p>Pizza</p>
             </div>
-            <div class="carditem">
+            <div class="carditem" data-food="Burger">
                 <div class="emoji">🍔</div>
                 <p>Burger</p>
             </div>
-            <div class="carditem">
+            <div class="carditem" data-food="Chicken">
                 <div class="emoji">🍗</div>
                 <p>Chicken</p>
             </div>
-            <div class="carditem">
+            <div class="carditem" data-food="Ice Cream">
                 <div class="emoji">🍦</div>
                 <p>Ice Cream</p>
             </div>
-            <div class="carditem">
+            <div class="carditem" data-food="Salad">
                 <div class="emoji">🥗</div>
                 <p>Salad</p>
             </div>
-            <div class="carditem">
+            <div class="carditem" data-food="Cake">
                 <div class="emoji">🍰</div>
                 <p>Cake</p>
             </div>
@@ -43,13 +43,32 @@
     </div>
 </body>
 <script>
-    let carditem = document.querySelectorAll('.carditem')
+//     let carditem = document.querySelectorAll('.carditem')
 
-    carditem.forEach(function(card) {
-    card.addEventListener("click", function() {
-       window.location.href = "last.html";
-    })
-})
+//     carditem.forEach(function(card) {
+//     card.addEventListener("click", function() {
+//        window.location.href = "last.html";
+//     })
+// })
     
+let carditem = document.querySelectorAll(".carditem");
+
+carditem.forEach(function(card) {
+
+    card.addEventListener("click", function() {
+
+        let food = card.getAttribute("data-food");
+
+        localStorage.setItem("selectedFood", food);
+
+        window.location.href = "last.html";
+
+    });
+
+});
+
+
+
+
 </script>
 </html>

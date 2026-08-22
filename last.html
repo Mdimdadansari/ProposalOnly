@@ -10,10 +10,33 @@
     <div class="lastmain">
         <div class="lastbox">
             <div class="texthind">शुक्र है तुमने (ना) नहीं कहा… अब ज़रा संभलकर रहना😡 मैं आ रहा हूँ तुम्हारा बम खाने🍽️🌸</div>
+            <div class="details">
+
+                <p>📅 Date: <span id="showDate"></span></p>
+                        
+                <p>⏰ Time: <span id="showTime"></span></p>
+                        
+                <p>🍽️ Food: <span id="showFood"></span></p>
+
+            </div>
             <div class="love"> I Love You So Much Motkii❤️😘,Mwaaaaaaaaaaaaahhhhhhhh😘🦏</div>
             <div class="heartemoji">🩷🩷🩷🩷🩷</div>
             <button class="button">Mai Bhi Daant katungii</button>
         </div>
     </div>
+
+    <script>
+
+let date = localStorage.getItem("selectedDate");
+let time = localStorage.getItem("selectedTime");
+let food = localStorage.getItem("selectedFood");
+
+document.querySelector("#showDate").textContent = date;
+
+document.querySelector("#showTime").textContent = time;
+
+document.querySelector("#showFood").textContent = food;
+
+</script>
 </body>
 </html>

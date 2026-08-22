@@ -70,3 +70,42 @@
     font-size: 38px;
     margin-top: 25px;
 }
+
+
+@media (max-width: 600px) {
+
+    .fourthmain {
+        padding: 20px;
+    }
+
+    .fourthbox {
+        width: 100%;
+        max-width: 350px;
+        height: 500px;
+    }
+
+    .fourthbox h1 {
+        font-size: 23px;
+        text-align: center;
+    }
+
+    .fourthbox p {
+        font-size: 17px;
+    }
+
+    .cards {
+        width: 100%;
+        padding: 0 5px;
+    }
+
+    .carditem {
+        width: 120px;
+        height: 115px;
+        margin: 6px;
+    }
+
+    .emoji {
+        font-size: 32px;
+        margin-top: 20px;
+    }
+}

@@ -64,3 +64,38 @@
     transform: scale(1.05);
     transition: 0.5s; 
 }
+
+@media (max-width: 600px) {
+
+    .lastmain {
+        padding: 20px;
+    }
+
+    .lastbox {
+    width: 350px;
+    max-width: 100%;
+    height: 400px;
+    margin: 0 auto;
+}
+
+    .texthind {
+        font-size: 21px;
+        padding: 25px 15px 10px;
+        text-align: center;
+    }
+
+    .love {
+        font-size: 15px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    .heartemoji {
+        font-size: 18px;
+    }
+
+    .button {
+        width: 280px;
+        max-width: 90%;
+    }
+}

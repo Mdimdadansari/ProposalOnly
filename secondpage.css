@@ -105,3 +105,47 @@ button:hover{
         transform: scale(1.05);
     }
 }
+
+
+@media (max-width: 600px) {
+
+    .secondpage {
+        width: 100%;
+        min-height: 100vh;
+        padding: 20px;
+    }
+
+    .box {
+        width: 100%;
+        max-width: 350px;
+        height: 430px;
+    }
+
+    .image img {
+        width: 150px;
+        height: 150px;
+        margin-top: 35px;
+    }
+
+    .text {
+        font-size: 22px;
+        text-align: center;
+        padding: 0 15px;
+    }
+
+    p {
+        font-size: 16px;
+        text-align: center;
+    }
+
+    button {
+        width: 140px;
+    }
+
+    .celebration {
+        width: 100%;
+        font-size: 20px;
+        letter-spacing: 5px;
+    }
+}
+
